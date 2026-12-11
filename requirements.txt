@@ -1,0 +1,6 @@
+# 项目依赖
+# 第 0 周只需要这三个
+
+openai>=1.50.0        # 兼容 DeepSeek / 通义 / OpenAI 的调用 SDK
+python-dotenv>=1.0.0  # 从 .env 文件读配置，避免把 key 写进代码
+httpx>=0.27.0         # HTTP 客户端，后面做流式请求会用到
